@@ -1,0 +1,8 @@
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/342.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/343.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/344.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/345.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/346.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/347.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/348.jpg)
+![](https://github.com/hzaydan/QWork/blob/main/tafsir/WebContent/349.jpg)
